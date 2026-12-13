@@ -1,0 +1,2 @@
+# Fuzz seeds are raw bytes (HTTP requests need their CRLFs): never normalize line endings.
+**/testsuite/** binary

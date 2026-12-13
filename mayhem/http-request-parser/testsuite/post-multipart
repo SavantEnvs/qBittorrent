@@ -1,0 +1,15 @@
+POST /api/v2/torrents/add HTTP/1.1
+Host: h
+Content-Type: multipart/form-data; boundary=BOUND
+Content-Length: 210
+
+--BOUND
+Content-Disposition: form-data; name="urls"
+
+magnet:?x
+--BOUND
+Content-Disposition: form-data; name="torrents"; filename="a.torrent"
+Content-Type: application/x-bittorrent
+
+d4:infoe
+--BOUND--

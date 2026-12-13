@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:base="http://example.org/"><title>Atom</title><updated>2003-12-13T18:30:02Z</updated>
+<entry><title type="html">E1</title><link rel="enclosure" type="application/x-bittorrent" href="t/1.torrent"/><link href="p/1"/><id>urn:uuid:1</id><updated>2003-12-13T18:30:02+01:00</updated><summary>s</summary><content type="xhtml"><div>c</div></content><author><name>N</name></author></entry>
+<entry><title>E2</title><link href="http://other/2"/><id>urn:uuid:2</id><published>2003-12-13T18:30:02.25Z</published></entry>
+</feed>

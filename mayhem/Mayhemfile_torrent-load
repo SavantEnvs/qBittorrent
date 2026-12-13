@@ -1,0 +1,11 @@
+project: savantenvs/qBittorrent
+target: torrent-load
+
+cmds:
+  - cmd: /mayhem/build/bin/fuzz_torrent_load
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/torrent-load/testsuite

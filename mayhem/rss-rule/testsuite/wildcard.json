@@ -1,0 +1,2 @@
+Show.Name.S02E05.1080p.WEB.x264
+{"Show rule":{"enabled":true,"priority":0,"useRegex":false,"mustContain":"Show*Name 1080p","mustNotContain":"720p|HDTV","episodeFilter":"2x1-3;4;5-;","lastMatch":"Sat, 01 Jun 2024 10:00:00 +0000","ignoreDays":0,"smartFilter":false,"affectedFeeds":["https://example.org/rss"],"previouslyMatchedEpisodes":["2x03"],"torrentParams":{"category":"tv","save_path":"/data/tv","tags":["a","b"],"stopped":false,"content_layout":"Original","download_limit":100}}}

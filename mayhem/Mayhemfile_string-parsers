@@ -1,0 +1,11 @@
+project: savantenvs/qBittorrent
+target: string-parsers
+
+cmds:
+  - cmd: /mayhem/build/bin/fuzz_string_parsers
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/string-parsers/testsuite

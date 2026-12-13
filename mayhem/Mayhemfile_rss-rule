@@ -1,0 +1,11 @@
+project: savantenvs/qBittorrent
+target: rss-rule
+
+cmds:
+  - cmd: /mayhem/build/bin/fuzz_rss_rule
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rss-rule/testsuite

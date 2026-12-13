@@ -1,0 +1,2 @@
+Another Show - 12 [1080p]
+{"regex":{"useRegex":true,"mustContain":"^another\\s+show\\s+-\\s+(\\d+)","mustNotContain":"(?i)batch","episodeFilter":"1x10-;","affectedFeeds":"https://example.org/a","previouslyMatchedEpisodes":"1x11","savePath":"/x","assignedCategory":"anime","addPaused":true,"createSubfolder":false},"legacy layout":{"torrentContentLayout":"NoSubfolder","ignoreDays":3,"lastMatch":"Sat, 01 Jun 2024 10:00:00 +0000"}}

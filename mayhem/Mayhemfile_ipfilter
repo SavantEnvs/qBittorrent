@@ -1,0 +1,11 @@
+project: savantenvs/qBittorrent
+target: ipfilter
+
+cmds:
+  - cmd: /mayhem/build/bin/fuzz_ipfilter
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ipfilter/testsuite
